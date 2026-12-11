@@ -1,0 +1,9 @@
+.env
+node_modules/
+dist/
+storage/
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+*.csv
